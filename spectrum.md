@@ -1,3 +1,5 @@
+https://github.com/barionleg/PC/wiki/spectrum
+
 disk L WEBB_OFFLINE/TblICI_SP/
 
 http://www.atomic-spectra.net/
