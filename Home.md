@@ -22,4 +22,7 @@ https://aibolem.github.io/unicodes/unicode.html#notes
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
+# RunI© ᚠ fe ᚡ V with 🥟 period
+
+
 MEN'DE'ЛЁВ
