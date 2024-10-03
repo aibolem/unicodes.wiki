@@ -14,6 +14,8 @@ ftp://ftp.unicode.org/Public/UNIDATA/UnicodeData.txt
 
 Tack!
 
+₽.$. APpro på det, ni skuldes ett eller flera liv på det glömda planet eller 📍 luna / moon ...
+
 ЭтО ниет про невменяемую нотацию
 
 https://ru.wikipedia.org/wiki/Невменная_нотация
