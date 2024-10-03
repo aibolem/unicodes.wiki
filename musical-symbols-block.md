@@ -647,5 +647,13 @@ https://github.com/aibolem/unicodes/wiki
 ![image](https://github.com/user-attachments/assets/cfb55baa-3027-4371-bf5f-c6ad32cbad9a)
 
 
+[圖示](https://zh.wikipedia.org/wiki/拜占庭音乐符号)
+
+
+
+![image](https://github.com/user-attachments/assets/91de1efe-df15-40e9-84d3-2c2eef360c84)
+
+
+
 A. d'BARionleg i.
 
