@@ -2,6 +2,10 @@ https://github.com/aibolem/unicodes/wiki/musical-symbols-block/
 
 https://github.com/aibolem/unicodes/wiki
 
+# musical symbols block
+
+## tbIi©$Å₽
+
 <table class="wikitable nounderlines Unicode" style="border-collapse:collapse;background:#FFFFFF;font-size:large;text-align:center">
 <tbody><tr>
 <td colspan="17" style="background:#F8F8F8;font-size:small"><b><a class="mw-selflink selflink">Musical Symbols</a></b><style data-mw-deduplicate="TemplateStyles:r1041539562">.mw-parser-output .citation{word-wrap:break-word}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}</style><sup class="citation nobold" id="ref_U1D100_as_of_Unicode_version"><a href="#endnote_U1D100_as_of_Unicode_version">[1]</a></sup><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1041539562"><sup class="citation nobold" id="ref_U1D100_grey"><a href="#endnote_U1D100_grey">[2]</a></sup><br /><a rel="nofollow" class="external text" href="https://www.unicode.org/charts/PDF/U1D100.pdf">Official Unicode Consortium code chart</a> (PDF)
@@ -590,3 +594,18 @@ https://github.com/aibolem/unicodes/wiki
 <dl><dd>1.<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1041539562"><span class="citation wikicite" id="endnote_U1D100_as_of_Unicode_version"><b><a href="#ref_U1D100_as_of_Unicode_version">^</a></b></span> As of Unicode version 16.0</dd>
 <dd>2.<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1041539562"><span class="citation wikicite" id="endnote_U1D100_grey"><b><a href="#ref_U1D100_grey">^</a></b></span> Grey areas indicate non-assigned code points</dd></dl>
 </td></tr></tbody></table>
+
+
+
+# Хазы & 🕃 тØoчкი 🕃 - СПRРABøчкинø - 
+
+http://www.canto.ru/txt.php?menu=refer&id=hazy
+
+Хазы - знаки музыкальной нотации, применявшиеся в средневековой арменской музыке. Основанная на хазах система нотации восходит к традициям палеовизантийского невменного письма (см. [невмы](http://www.canto.ru/txt.php?menu=refer&id=nevmen)). Существует свыше 40 основных, до 20 вспомогательных и множество производных знаков. Конкретное ладоинтонационное значение хазы получают в зависимости от [гласа](http://www.canto.ru/txt.php?menu=refer&id=glas) и жанра песнопения. Возникнув в 8-9 вв., система хазового написания развивалась до 12-13 вв. в коренной Армении, а с 12 в.- в Киликийском армянском государстве. С 15 в. развитие хазового письма прекратилось, и, с упадком культуры феодальной Армении, оно было предано забвению. В кон. 19-20 вв. европейские и армянские учёные начали изучать средневековую армянскую нотацию; среди них особое место принадлежит Комитасу. Ныне центром изучения хазовых знамен является Институт древних рукописей "Матенадаран" им. Месропа Маштоца.
+
+![image](https://github.com/user-attachments/assets/48ca9ce1-bfa7-4f59-b6b5-15f5bf37839b)
+
+
+Большой энциклопедический словарь. Музыка. Москва, 1998.
+Н.К. Тагмизян.
+
