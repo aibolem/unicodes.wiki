@@ -26,5 +26,7 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
 ![image](https://github.com/user-attachments/assets/0461f7b4-665d-47f6-a3c6-e77222f53d53)
 
+fonts like bukvede: https://www.dafont.com/submit.php
+
 
 MEN'DE'ЛЁВ
