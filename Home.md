@@ -28,5 +28,8 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
 fonts like bukvede: https://www.dafont.com/submit.php
 
+named-character-references
+
+https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references
 
 MEN'DE'ЛЁВ
