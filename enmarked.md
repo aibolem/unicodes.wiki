@@ -4,7 +4,7 @@ TÅLK text .html .xml translator
 
 https://barionleg.github.io/enmarked/dingus/index.html
 
-![image](https://github.com/user-attachments/assets/876119e6-9ee9-40a3-b2da-8ae301feaaa9)
+![image](https://github.com/user-attachments/assets/d42ac258-4b74-4995-9110-f03b643ae4dc)
 
 
 http://elib.shpl.ru/assets/application-c3d80098ae6c065394b8e51a1f8cd0d4dcf814e3c794d0c69a589e238fa3eeb2.js
