@@ -22,6 +22,11 @@ https://aibolem.github.io/unicodes/unicode.html#notes
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
+___
+___
+
+https://aibolem.github.io/unicodes/unicode.html#x16A0
+
 # RunI© [0x16A0] ᚠ fe [0x16A1] ᚡ V with 🥟 period჻ ᚹ RUNIC LETTER WUNJO, WYNN, W, в вიКuрuллიце [0x16B9] ...
 
 ![image](https://github.com/user-attachments/assets/0461f7b4-665d-47f6-a3c6-e77222f53d53)
