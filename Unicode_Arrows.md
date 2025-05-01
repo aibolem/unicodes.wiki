@@ -2,9 +2,20 @@
 
 [![image](https://github.com/user-attachments/assets/e4824429-d0f3-4c7d-b771-1cb667f79280)![image](https://github.com/user-attachments/assets/dae5f122-3739-44fd-8774-482f94e06187)](https://aibolem.github.io/AbChemdb/chemistry/rule03.html)
 
+BRAILLE CHEMICLE
+
+https://github.com/aibolem/AbChemdb/tree/main/chemistry
+
 https://aibolem.github.io/AbChemdb/chemistry/rule03.html
 
-![image](https://github.com/user-attachments/assets/e4824429-d0f3-4c7d-b771-1cb667f79280)![image](https://github.com/user-attachments/assets/dae5f122-3739-44fd-8774-482f94e06187)
+⠠⠐⠗⠤⠏⠕⠔⠞⠬⠂⠀⠃⠜⠗⠫
+
+![image](https://github.com/user-attachments/assets/e4824429-d0f3-4c7d-b771-1cb667f79280)
+
+⠠⠇⠑⠋⠞⠤⠏⠕⠔⠞⠬⠂⠀⠃⠜⠗⠫	
+
+![image](https://github.com/user-attachments/assets/dae5f122-3739-44fd-8774-482f94e06187)
+
 
 <html>
 <body>
