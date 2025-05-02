@@ -37,4 +37,10 @@ named-character-references
 
 https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references
 
+# ARROWS
+
+https://aibolem.github.io/unicodes/appows/index.html
+
+
+
 MEN'DE'ЛЁВ
