@@ -37,7 +37,7 @@ named-character-references
 
 https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references
 
-# ARROWS
+# [ARROWS](https://github.com/aibolem/unicodes/tree/master/appows)
 
 https://aibolem.github.io/unicodes/appows/index.html
 
