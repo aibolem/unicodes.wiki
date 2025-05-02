@@ -1,4 +1,4 @@
-### [ARROWS](https://github.com/aibolem/unicodes/tree/master/appows)
+### [ARROWS UNICOdE](https://github.com/aibolem/unicodes/tree/master/appows)
 
 https://aibolem.github.io/unicodes/appows/index.html
 
