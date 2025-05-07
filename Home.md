@@ -14,13 +14,17 @@ https://aibolem.github.io/unicodes/unicode.html
 ![image](https://github.com/user-attachments/assets/9809c402-edbc-4bd0-9db7-ca99322e30f3)
 
 
-https://aibolem.github.io/unicodes/unicode.html#notes
+https://aibolem.github.io/unicodes/unicode.html#notes:~:text=%E1%A2%A9-,Musical%20Symbols,-4991%20Rl
+
+![image](https://github.com/user-attachments/assets/0b4e1eb5-5b90-4ca8-b718-ce091d783669)
+
+Arrows: https://aibolem.github.io/unicodes/unicode.html#x2190
 
 ![image](https://github.com/user-attachments/assets/57eab0d3-45ed-4f1a-9652-a0c77e4584d3)
 
-[円 MEN'DE'ЛЁВიYS EXTENDED PERIODIC TABLE 325 && BŒYOND CHEMICAL ELEMENTS ЧØŒ 円](https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html)
+[円 MEN'DE'ЛЁВიYS EXTENDED PERIODIC TABLE 326 && BŒYOND CHEMICAL ELEMENTS ЧØŒ 円](https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html)
 
-https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
+https://aibolem.github.io/TbIICSA_p_beta_Ch/1_326_&_beyond.html
 
 ___
 ___
