@@ -20,3 +20,5 @@ U+1F76x	🝠	🝡	🝢	🝣	🝤	🝥	🝦	🝧	🝨	🝩	🝪	🝫	🝬	🝭	�
 U+1F77x	🝰	🝱	🝲	🝳	🝴	🝵	🝶					🝻	🝼	🝽	🝾	🝿
 
 ```
+
+detaljerade beskrivning: https://en.wikipedia.org/wiki/Alchemical_symbol
