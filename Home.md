@@ -45,6 +45,9 @@ https://html.spec.whatwg.org/multipage/named-characters.html#named-character-ref
 
 https://aibolem.github.io/unicodes/appows/index.html
 
+# BRAILLE: https://aibolem.github.io/unicodes/unicode.html#x2800
+
+![image](https://github.com/user-attachments/assets/bcb9243c-99cb-47af-8784-78a0100524c4)
 
 
 [MEN'DE'ЛЁВ](https://barionleg.github.io/ABC_ub_particles/saabc.html)
