@@ -49,6 +49,6 @@ https://aibolem.github.io/unicodes/appows/index.html
 
 ![image](https://github.com/user-attachments/assets/bcb9243c-99cb-47af-8784-78a0100524c4)
 
-[Cinnabar](https://en.wikipedia.org/wiki/Cinnabar) ([mercury sulfide](https://en.wikipedia.org/wiki/Mercury_sulfide)) 🜓 (<img src="https://en.wikipedia.org/wiki/Alchemical_symbol#/media/File:Cinnabar_symbol.svg" height="20"/>)
+[Cinnabar](https://en.wikipedia.org/wiki/Cinnabar) ([mercury sulfide](https://en.wikipedia.org/wiki/Mercury_sulfide)) 🜓 (<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cinnabar_symbol.svg" height="20"/>)
 
 [MEN'DE'ЛЁВ](https://barionleg.github.io/ABC_ub_particles/saabc.html)
