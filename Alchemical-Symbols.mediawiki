@@ -1,4 +1,0 @@
-==Unicode==
-{{main article|Alchemical Symbols (Unicode block)}}
-The Alchemical Symbols block was added to [[Unicode]] in 2010 as part of Unicode 6.0.<ref>{{cite web |url=https://www.unicode.org/versions/Unicode6.0.0/ |title=Unicode 6.0.0 |publisher=[[Unicode Consortium]] |date=11 October 2010 |access-date=21 October 2019}}</ref>
-{{Unicode chart Alchemical Symbols}}
