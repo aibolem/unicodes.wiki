@@ -1,6 +1,14 @@
 [Welcome to the unicodes wiki!
 ](https://github.com/aibolem/unicodes/wiki/)
 
+# 𓏬 
+
+L:\Clones_github\KANJI\muzik.gr.jp\utan_intervall_skriven_herackloglifes\uR\turned_mirored\saved\tenji_iliet_files\unicode
+
+... UCD/NamesList.html
+
+
+
 UNICOdE 1
 
 https://aibolem.github.io/unicodes/public/index.html
