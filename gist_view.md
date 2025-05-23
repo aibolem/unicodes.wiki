@@ -74,3 +74,5 @@ other hit:
 ![image](https://github.com/user-attachments/assets/75c3764b-9104-4bcf-948e-75e4effd2325)
 
 [㌀” U+3300 Square Apaato Unicode Character](https://www.compart.com/en/unicode/U+3300)
+
+https://gist.github.com/barionleg/70f3e70f7618d941cffce40b4ea30360
