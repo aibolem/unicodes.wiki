@@ -2,7 +2,7 @@
 
 # ○
 
-### white circle unicode
+### white circle unicode: https://github.com/aibolem/MSEdgeExplainers
 
 https://barionleg.github.io/baegaistview/?5ce327f37c2a8df6d1a0c18122362371
 
