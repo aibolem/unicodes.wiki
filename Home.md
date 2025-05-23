@@ -1,5 +1,10 @@
-[Welcome to the unicodes wiki!
-](https://github.com/aibolem/unicodes/wiki/)
+[Welcome to the unicodes wiki!](https://github.com/aibolem/unicodes/wiki/)
+
+# ○
+
+### white circle unicode
+
+https://barionleg.github.io/baegaistview/?5ce327f37c2a8df6d1a0c18122362371
 
 # 𓏬 
 
