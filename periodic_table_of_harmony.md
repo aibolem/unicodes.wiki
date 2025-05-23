@@ -1,5 +1,7 @@
-[Welcome to the periodic_table_of_harmony wiki!
-](https://github.com/barionleg/periodic_table_of_harmony/wiki/)
+[Welcome to the periodic_table_of_harmony wiki!](https://github.com/barionleg/periodic_table_of_harmony/wiki/)
+
+# ჼA₽mony_periodic_table_of_harmony
+
 
 <!--![image](https://github.com/user-attachments/assets/804e2b2b-f91b-4e33-9bb5-d14f16425bf5)-->
 
