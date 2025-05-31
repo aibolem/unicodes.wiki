@@ -67,3 +67,10 @@ https://aibolem.github.io/unicodes/appows/index.html
 [se uPp AII_chemical_symbol](https://en.wikipedia.org/wiki/Alchemical_symbol) [Aibolem шiki](https://github.com/aibolem/unicodes/wiki/AI)
 
 [MEN'DE'ЛЁВ](https://barionleg.github.io/ABC_ub_particles/saabc.html)
+
+
+___
+
+https://aibolem.github.io/unicodes/public/13.0.0/ucd/casefolding.txt
+
+![image](https://github.com/user-attachments/assets/6996051b-5e4a-4c21-8b03-228857097c48)
