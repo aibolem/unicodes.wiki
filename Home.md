@@ -1,6 +1,6 @@
 [Welcome to the unicodes wiki!](https://github.com/aibolem/unicodes/wiki/)
 
-# ○ ¦
+# ○ [¦](https://toolstud.io/web/charmap.php?encoded=brvbar)
 
 ```
 HTML character: ¦ = &brvbar; 
