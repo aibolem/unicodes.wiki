@@ -2,6 +2,23 @@
 
 # ○
 
+```
+HTML character: ¦ = &brvbar; 
+
+«broken bar (broken vertical bar)» 
+
+Fonts: italic: ¦ • bold: ¦ • code: ¦ • serif: ¦ • sans-serif: ¦ • fixed: ¦ 
+
+HTML-encoded: &brvbar; 
+
+Unicode codepoint: &#166; 
+
+Unicode hexadecimal: U+00A6 
+
+URL Encoded: %C2%A6
+
+```
+
 ### white circle unicode: https://github.com/aibolem/MSEdgeExplainers
 
 https://barionleg.github.io/baegaistview/?5ce327f37c2a8df6d1a0c18122362371
