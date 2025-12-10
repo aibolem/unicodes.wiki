@@ -1,4 +1,4 @@
-☰_Trigram_I_Ching_hexagrams
+[☰_Trigram_I_Ching_hexagrams](https://github.com/aibolem/unicodes/wiki/%E2%98%B0_Trigram_I_Ching_hexagrams)
 
 
 I Ching hexagrams 
