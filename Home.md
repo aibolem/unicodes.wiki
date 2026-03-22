@@ -52,7 +52,7 @@ Arrows: https://aibolem.github.io/unicodes/unicode.html#x2190
 
 ![image](https://github.com/user-attachments/assets/57eab0d3-45ed-4f1a-9652-a0c77e4584d3)
 
-[円 MEN'DE'ЛЁВიYS EXTENDED PERIODIC TABLE 326 && BŒYOND CHEMICAL ELEMENTS ЧØŒ 円](https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html)
+[円 MEN'DE'ЛЁВიYS EXTENDED PERIODIC TABLE 326 && BŒYOND CHEMICAL ELEMENTS ЧØŒ 円](https://aibolem.github.io/TbIICSA_p_beta_Ch/1_326_&_beyond.html)
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/1_326_&_beyond.html
 
