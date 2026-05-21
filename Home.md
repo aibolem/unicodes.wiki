@@ -1,5 +1,7 @@
 [Welcome to the unicodes wiki!](https://github.com/aibolem/unicodes/wiki/)
 
+# With one symbol arrived world; ერთი სიმბოლოთი მოსული მსოფლიო, რომელიც გვერდხედში არის | ხოლო ზედხედში ○, ჰარმონიული ველი, ტალღა (welle) სინათლეში, ანუ SPECTRum დაშიფრული ვიზუალური სიმბოლო.
+
 # ○ [¦](https://toolstud.io/web/charmap.php?encoded=brvbar)
 
 ```
