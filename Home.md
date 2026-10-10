@@ -57,6 +57,8 @@ ___
 
 to write [უ̂](https://ka.wikipedia.org/wiki/%E1%83%A3%CC%82) we can use U+10E3 and U+0302, first means უ and second <span typeof="mw:Entity">◌</span><span typeof="mw:Entity">̂</span> Caron or [ˆ](https://en.wikipedia.org/wiki/Caron) after letter უ to get caron over letter.
 
+https://gist.github.com/barionleg/ec2d2829ad1d0a172f3065634e33068d
+
 ___
 
 fattas [Laziska](https://www.omniglot.com/writing/laz.htm)
