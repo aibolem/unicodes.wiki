@@ -110,9 +110,15 @@ fattas [Laziska](https://www.omniglot.com/writing/laz.htm)
 
 # ASCII and HTML Codes
 
+### to find ˆ (for ex.)
+
 https://aibolem.github.io/unicodes/HTMLandASCIItableC1.html
 
 <img width="454" height="169" alt="image" src="https://github.com/user-attachments/assets/cb9a2d83-6347-4863-8175-47617761a5e6" />
+
+https://aibolem.github.io/unicodes/html-list.html
+
+<img width="544" height="243" alt="image" src="https://github.com/user-attachments/assets/5bac1a25-6ffb-4a84-956b-a4468023258b" />
 
 
 # [Block_Elements](https://en.wikipedia.org/wiki/Block_Elements)
