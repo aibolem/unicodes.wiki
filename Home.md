@@ -47,6 +47,11 @@ https://aibolem.github.io/unicodes/unicode.html
 
 ![image](https://github.com/user-attachments/assets/9809c402-edbc-4bd0-9db7-ca99322e30f3)
 
+https://aibolem.github.io/unicodes/unicode.html#x10A0
+
+<img width="741" height="445" alt="image" src="https://github.com/user-attachments/assets/2d4ccdde-2aa9-4fc7-b5b1-2ff39d6e6002" />
+
+
 # [Block_Elements](https://en.wikipedia.org/wiki/Block_Elements)
 
 ```
