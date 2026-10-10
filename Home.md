@@ -53,6 +53,8 @@ https://aibolem.github.io/unicodes/unicode.html#x10A0
 
 <img width="741" height="445" alt="image" src="https://github.com/user-attachments/assets/2d4ccdde-2aa9-4fc7-b5b1-2ff39d6e6002" />
 
+to write [უ̂](https://ka.wikipedia.org/wiki/%E1%83%A3%CC%82) we can use U+10E3 and U+0302, first means უ and second <span typeof="mw:Entity">◌</span><span typeof="mw:Entity">̂</span> Caron or [ˆ](https://en.wikipedia.org/wiki/Caron) after letter.
+
 fattas [Laziska](https://www.omniglot.com/writing/laz.htm)
 
 <!--Sample text in Laz (Georgian alphabet) 
