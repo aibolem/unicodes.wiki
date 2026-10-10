@@ -47,10 +47,66 @@ https://aibolem.github.io/unicodes/unicode.html
 
 ![image](https://github.com/user-attachments/assets/9809c402-edbc-4bd0-9db7-ca99322e30f3)
 
+Georgian/Georgien
+
 https://aibolem.github.io/unicodes/unicode.html#x10A0
 
 <img width="741" height="445" alt="image" src="https://github.com/user-attachments/assets/2d4ccdde-2aa9-4fc7-b5b1-2ff39d6e6002" />
 
+fattas Laziska
+
+<!--Sample text in Laz (Georgian alphabet) 
+
+ანდღანი ფანდა ვარ ბზირათ შკუ დო შკუ ბიჲათ. არ ვროსი დოლობინბორათ. ფეჲათეფე ჯებვროსათ. ანდღანი ფ̌ანდა ვარ ბზირათ. ათხე დო ანდღანი ბუნთალათ, არ ვროსი ნდღა დოფჩადათ, ჰაშოთე ჯენდღანი ბოვედათ, ანდღანი ფ̌ანდა ვარ ბზირათ. მითი გური მოჯებუთინათ. ირი ოროფა მებუთიშათ. ფეჲათობაშა ბიშლეთინათ. ანდღანი ფ̌ანდა ვარ ბზირათ. ვროსობა დადალა რენ! ფეჲათობა დაჩხურინ! ჯებონდზირათნა ფეჲათობა, დიჟვალასენ ვროსობა... -->
+
+<html>
+<body>
+<!--StartFragment-->
+<h2>Sample text in Laz (Georgian alphabet)</h2>
+
+   <h3>&#x10D0;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10E4;&#x10D0;&#x10DC;&#x10D3;&#x10D0; &#x10D5;&#x10D0;&#x10E0; &#x10D1;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;</h3>
+   <p>&#x10E8;&#x10D9;&#x10E3; &#x10D3;&#x10DD; &#x10E8;&#x10D9;&#x10E3; &#x10D1;&#x10D8;&#x10F2;&#x10D0;&#x10D7;.<br />
+   &#x10D0;&#x10E0; &#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10D8; &#x10D3;&#x10DD;&#x10DA;&#x10DD;&#x10D1;&#x10D8;&#x10DC;&#x10D1;&#x10DD;&#x10E0;&#x10D0;&#x10D7;.<br />
+   &#x10E4;&#x10D4;&#x10F2;&#x10D0;&#x10D7;&#x10D4;&#x10E4;&#x10D4; &#x10EF;&#x10D4;&#x10D1;&#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10D0;&#x10D7;.<br />
+   &#x10D0;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10E4;&#x030C;&#x10D0;&#x10DC;&#x10D3;&#x10D0; &#x10D5;&#x10D0;&#x10E0; &#x10D1;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;.<br />
+   &#x10D0;&#x10D7;&#x10EE;&#x10D4; &#x10D3;&#x10DD; &#x10D0;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10D1;&#x10E3;&#x10DC;&#x10D7;&#x10D0;&#x10DA;&#x10D0;&#x10D7;,<br />
+   &#x10D0;&#x10E0; &#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10D8; &#x10DC;&#x10D3;&#x10E6;&#x10D0; &#x10D3;&#x10DD;&#x10E4;&#x10E9;&#x10D0;&#x10D3;&#x10D0;&#x10D7;,<br />
+   &#x10F0;&#x10D0;&#x10E8;&#x10DD;&#x10D7;&#x10D4; &#x10EF;&#x10D4;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10D1;&#x10DD;&#x10D5;&#x10D4;&#x10D3;&#x10D0;&#x10D7;,<br />
+   &#x10D0;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10E4;&#x030C;&#x10D0;&#x10DC;&#x10D3;&#x10D0; &#x10D5;&#x10D0;&#x10E0; &#x10D1;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;.<br />
+   &#x10DB;&#x10D8;&#x10D7;&#x10D8; &#x10D2;&#x10E3;&#x10E0;&#x10D8; &#x10DB;&#x10DD;&#x10EF;&#x10D4;&#x10D1;&#x10E3;&#x10D7;&#x10D8;&#x10DC;&#x10D0;&#x10D7;.<br />
+   &#x10D8;&#x10E0;&#x10D8; &#x10DD;&#x10E0;&#x10DD;&#x10E4;&#x10D0; &#x10DB;&#x10D4;&#x10D1;&#x10E3;&#x10D7;&#x10D8;&#x10E8;&#x10D0;&#x10D7;.<br />
+   &#x10E4;&#x10D4;&#x10F2;&#x10D0;&#x10D7;&#x10DD;&#x10D1;&#x10D0;&#x10E8;&#x10D0; &#x10D1;&#x10D8;&#x10E8;&#x10DA;&#x10D4;&#x10D7;&#x10D8;&#x10DC;&#x10D0;&#x10D7;.<br />
+   &#x10D0;&#x10DC;&#x10D3;&#x10E6;&#x10D0;&#x10DC;&#x10D8; &#x10E4;&#x030C;&#x10D0;&#x10DC;&#x10D3;&#x10D0; &#x10D5;&#x10D0;&#x10E0; &#x10D1;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;.<br />
+   &#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10DD;&#x10D1;&#x10D0; &#x10D3;&#x10D0;&#x10D3;&#x10D0;&#x10DA;&#x10D0; &#x10E0;&#x10D4;&#x10DC;!<br />
+   &#x10E4;&#x10D4;&#x10F2;&#x10D0;&#x10D7;&#x10DD;&#x10D1;&#x10D0; &#x10D3;&#x10D0;&#x10E9;&#x10EE;&#x10E3;&#x10E0;&#x10D8;&#x10DC;!<br />
+   &#x10EF;&#x10D4;&#x10D1;&#x10DD;&#x10DC;&#x10D3;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;&#x10DC;&#x10D0; &#x10E4;&#x10D4;&#x10F2;&#x10D0;&#x10D7;&#x10DD;&#x10D1;&#x10D0;,<br />
+   &#x10D3;&#x10D8;&#x10DF;&#x10D5;&#x10D0;&#x10DA;&#x10D0;&#x10E1;&#x10D4;&#x10DC; &#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10DD;&#x10D1;&#x10D0;...
+   </p>
+   <h2>Sample text in Laz (Latin alphabet)</h2>
+   <h3>And&#x011F;ani Panda Var Bzirat</h3>
+   <p>&#x015E;&#x1E31;u do &#x015F;&#x1E31;u biyat.<br />
+   Ar vrosi dolobinborat.<br />
+   Peyatepe cebvrosat.<br />
+   And&#x011F;ani p&#x030C;anda var bzirat.<br />
+   Atxe do and&#x011F;ani buntalat,<br />
+   Ar vrosi nd&#x011F;a dop&#x00E7;adat,<br />
+   Ha&#x015F;ote cend&#x011F;ani bo&#x10D5;edat,<br />
+   And&#x011F;ani p&#x030C;anda var bzirat.<br />
+   Miti guri mocebutinat.<br />
+   &#x0130;ri oropa mebuti&#x015F;at.<br />
+   Peyatoba&#x015F;a bi&#x015F;letinat.<br />
+   And&#x011F;ani p&#x030C;anda var bzirat.<br />
+   Vrosoba dadala ren!<br />
+   Peyatoba da&#x00E7;xurin!<br />
+   Cebondziratna peyatoba,<br />
+   Dijvalasen vrosoba...
+   </p>
+   <p><em>Source: Poem by Bahadir Kele&#x015F;</em>
+   </p>
+
+<!--EndFragment-->
+</body>
+</html>
 
 # [Block_Elements](https://en.wikipedia.org/wiki/Block_Elements)
 
