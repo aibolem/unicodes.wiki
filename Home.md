@@ -82,7 +82,7 @@ fattas Laziska
    &#x10EF;&#x10D4;&#x10D1;&#x10DD;&#x10DC;&#x10D3;&#x10D6;&#x10D8;&#x10E0;&#x10D0;&#x10D7;&#x10DC;&#x10D0; &#x10E4;&#x10D4;&#x10F2;&#x10D0;&#x10D7;&#x10DD;&#x10D1;&#x10D0;,<br />
    &#x10D3;&#x10D8;&#x10DF;&#x10D5;&#x10D0;&#x10DA;&#x10D0;&#x10E1;&#x10D4;&#x10DC; &#x10D5;&#x10E0;&#x10DD;&#x10E1;&#x10DD;&#x10D1;&#x10D0;...
    </p>
-   <h2>Sample text in Laz (Latin alphabet)</h2>
+   <h2>Sample text in Laz (Translit ABC)</h2>
    <h3>And&#x011F;ani Panda Var Bzirat</h3>
    <p>&#x015E;&#x1E31;u do &#x015F;&#x1E31;u biyat.<br />
    Ar vrosi dolobinborat.<br />
