@@ -108,6 +108,13 @@ fattas [Laziska](https://www.omniglot.com/writing/laz.htm)
 </body>
 </html>
 
+# ASCII and HTML Codes
+
+https://aibolem.github.io/unicodes/HTMLandASCIItableC1.html
+
+<img width="454" height="169" alt="image" src="https://github.com/user-attachments/assets/cb9a2d83-6347-4863-8175-47617761a5e6" />
+
+
 # [Block_Elements](https://en.wikipedia.org/wiki/Block_Elements)
 
 ```
